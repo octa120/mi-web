@@ -1,0 +1,24 @@
+{% load static %}
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sabor PROA - Inicio</title>
+    <link rel="stylesheet" href="{% static 'menu/estilos.css' %}">
+</head>
+<body>
+    <header>
+        <img src="https://4jata.wordpress.com/wp-content/uploads/2018/08/bienvenidos.png?w=660" alt="Banner de Sabor PROA" style="width:50%;">
+        <h1>Bienvenido a Sabor PROA</h1>
+        <nav>
+            <a href="{% url 'index' %}">Inicio</a> |
+            <a href="{% url 'desayunos' %}">Desayunos</a> |
+            <a href="{% url 'almuerzos' %}">Almuerzos</a> |
+            <a href="{% url 'cenas' %}">Cenas</a>
+        </nav>
+    </header>
+    <section>
+        <h2>Menú del Día</h2>
+        <p>Disfruta de la mejor comida en Sabor PROA.</p>
+    </section>
+</body>
+</html>

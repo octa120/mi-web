@@ -1,0 +1,26 @@
+{% load static %}
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Desayunos - Sabor PROA</title>
+    <link rel="stylesheet" href="{% static 'menu/estilos.css' %}">
+</head>
+<body>
+    <header>
+        <img src="https://4jata.wordpress.com/wp-content/uploads/2018/08/bienvenidos.png?w=660" alt="Banner de Sabor PROA" style="width:50%;">
+        <h1>Desayunos</h1>
+        <nav>
+            <a href="{% url 'index' %}">Inicio</a> |
+            <a href="{% url 'desayunos' %}">Desayunos</a> |
+            <a href="{% url 'almuerzos' %}">Almuerzos</a> |
+            <a href="{% url 'cenas' %}">Cenas</a>
+        </nav>
+    </header>
+    <section>
+        <h2>Opciones de Desayuno</h2>
+        <ul>
+            <li>Huevos revueltos</li>
+        </ul>
+    </section>
+</body>
+</html>
